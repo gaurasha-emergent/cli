@@ -2,6 +2,7 @@ package issue
 
 import (
 	"github.com/MakeNowJust/heredoc"
+	cmdCascadeClose "github.com/cli/cli/v2/pkg/cmd/issue/cascadeclose"
 	cmdClose "github.com/cli/cli/v2/pkg/cmd/issue/close"
 	cmdComment "github.com/cli/cli/v2/pkg/cmd/issue/comment"
 	cmdCreate "github.com/cli/cli/v2/pkg/cmd/issue/create"
@@ -52,6 +53,7 @@ func NewCmdIssue(f *cmdutil.Factory) *cobra.Command {
 		cmdView.NewCmdView(f, nil),
 		cmdComment.NewCmdComment(f, nil),
 		cmdClose.NewCmdClose(f, nil),
+		cmdCascadeClose.NewCmdCascadeClose(f, nil),
 		cmdReopen.NewCmdReopen(f, nil),
 		cmdEdit.NewCmdEdit(f, nil),
 		cmdDevelop.NewCmdDevelop(f, nil),
